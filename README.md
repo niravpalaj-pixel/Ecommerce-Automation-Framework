@@ -1,21 +1,14 @@
-# Ecommerce Automation Framework
-
-This project is a simple **Automation Testing Framework** using **Selenium + TestNG**.  
-It automates the login functionality for [saucedemo.com](https://www.saucedemo.com).
-
-## Features
-- Page Object Model (POM) design
-- Login test automation
-- TestNG framework
-- Easy to extend for other test cases
-
-## How to Run
-1. Clone the repo  
-2. Import into IntelliJ / Eclipse as Maven project  
-3. Run `LoginTest.java` with TestNG  
-
-## Tech Stack
-- Selenium WebDriver
-- Java
-- TestNG
-- Maven
+ecommerce-smoke-tests/
+├─ .github/workflows/ci.yml
+├─ pom.xml
+├─ README.md
+├─ src
+│  ├─ main/java/pages
+│  │  ├─ BasePage.java
+│  │  ├─ LoginPage.java
+│  │  └─ InventoryPage.java
+│  └─ test/java/tests
+│     ├─ BaseTest.java
+│     ├─ LoginTest.java
+│     └─ AddToCartTest.java
+└─ testng.xml
